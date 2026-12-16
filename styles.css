@@ -1,14 +1,14 @@
 :root {
   /* 60% dominant */
-  --bg: #F4F1DE;
+  --bg: #10172A;
   /* 30% secondary */
-  --card-bg: #BCA898;
-  --border: #A89179;
-  --muted: #6B5D4E;
+  --card-bg: #1E293B;
+  --border: #2F3B57;
+  --muted: #94A3B8;
   /* 10% accent */
-  --accent: #F86624;
+  --accent: #FF5FA2;
   /* neutral for body text, not part of the 60-30-10 split */
-  --fg: #3A2E22;
+  --fg: #E8ECF5;
 }
 
 * {
